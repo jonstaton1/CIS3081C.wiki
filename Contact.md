@@ -1,0 +1,1 @@
+This page contains a simple contact form that can be connected to email and used for communication.
