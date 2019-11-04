@@ -1,1 +1,1 @@
-This page contains the items from the menu database that are labeled as mexican dishes.
+This page contains the items from the menu database that are labeled as Mexican dishes.
