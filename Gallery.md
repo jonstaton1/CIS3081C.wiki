@@ -1,0 +1,1 @@
+This page contains images of the restaurant and food so the viewer can have an idea of what to expect. 
